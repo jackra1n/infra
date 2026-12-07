@@ -111,7 +111,6 @@
     {
       "description": "Auto-merge minor updates for approved packages",
       "matchPackageNames": [
-        "ghcr.io/gethomepage/homepage",
         "cloudflare/cloudflared"
       ],
       "matchUpdateTypes": ["minor"],
