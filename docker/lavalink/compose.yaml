@@ -24,14 +24,14 @@ services:
           memory: 2.5G
 
   yt-cipher:
-    image: ghcr.io/kikkia/yt-cipher:master
+    image: ghcr.io/kikkia/yt-cipher:master@sha256:bef6d041063d0da879ddb8729ff7f66a3354e4d1eada6188613a0bb7ecd2e7ac
     environment:
       - API_TOKEN=${YT_CIPHER_API_TOKEN:?Set YT_CIPHER_API_TOKEN}
       - OVERRIDE_PLAYER_VARIANT=IAS
     restart: unless-stopped
 
   spotify-tokener:
-    image: ghcr.io/topi314/spotify-tokener:master
+    image: ghcr.io/topi314/spotify-tokener:master@sha256:7841fa6144bd27b75b3ffc5d89c8201f833e0b9e2d3e8b4d5af8371504fd43f8
     init: true
     restart: unless-stopped
     deploy:
