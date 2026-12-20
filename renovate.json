@@ -100,6 +100,18 @@
       ]
     },
     {
+      "description": "Auto-merge digest updates for images pinned to a moving tag",
+      "matchPackageNames": [
+        "ghcr.io/kikkia/yt-cipher",
+        "ghcr.io/topi314/spotify-tokener",
+        "ghcr.io/claabs/epicgames-freegames-node"
+      ],
+      "matchUpdateTypes": ["digest"],
+      "automerge": true,
+      "automergeType": "pr",
+      "ignoreTests": true
+    },
+    {
       "description": "Auto-merge patch updates",
       "matchUpdateTypes": [
         "patch"
