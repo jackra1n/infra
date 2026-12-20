@@ -10,7 +10,7 @@ server:
 lavalink:
   plugins:
     - dependency: com.github.topi314.lavasrc:lavasrc-plugin:4.8.3
-    - dependency: dev.lavalink.youtube:youtube-plugin:2be8e542d3f6f178e048dca565892684c2e40177
+    - dependency: dev.lavalink.youtube:youtube-plugin:7e11ffa8e378047f92cf6f61306be769d3bddb80
       snapshot: true
   pluginsDir: ./plugins
   server:
