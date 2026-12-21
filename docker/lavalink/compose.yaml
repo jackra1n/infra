@@ -24,7 +24,7 @@ services:
           memory: 2.5G
 
   yt-cipher:
-    image: ghcr.io/kikkia/yt-cipher:master@sha256:bef6d041063d0da879ddb8729ff7f66a3354e4d1eada6188613a0bb7ecd2e7ac
+    image: ghcr.io/kikkia/yt-cipher:master@sha256:8e6bcbc043d948fb6da0c096de7d2497010928d70d2ae603fce3adb40e736c28
     environment:
       - API_TOKEN=${YT_CIPHER_API_TOKEN:?Set YT_CIPHER_API_TOKEN}
       - OVERRIDE_PLAYER_VARIANT=IAS
