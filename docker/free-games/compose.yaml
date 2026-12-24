@@ -2,7 +2,7 @@ name: epic-games-free-games
 
 services:
   free-games-claimer:
-    image: ghcr.io/claabs/epicgames-freegames-node:latest@sha256:772a1ccefb81ce65c095152a2d95065c55f4f51bf24c53fed56192c8182f4403
+    image: ghcr.io/claabs/epicgames-freegames-node:latest@sha256:0794a3f541f5a7ba1dca36546601d1fcefa818c22e16a801b990f4fd7d0fd96f
     container_name: epic-free-games
     volumes:
       - ${DOCKER_DATA_DIR:?error}/${COMPOSE_PROJECT_NAME:?error}/config/:/usr/app/config
